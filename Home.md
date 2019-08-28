@@ -18,4 +18,9 @@ output: word file with counted records starting with letter 'A' or 'a'
 
 ## Problem3 - Bonus Question : Determine the prime number in input and print number only once
 Inputs: word file (inserted into HDFS system) with numbers  
-output: word file with representation of the number being prime of not.
+  
+![](https://github.com/charantej224/icp2_map_reduce_example/blob/master/images/icp2_bonus_input.JPG)  
+
+output: word file with representation of the number being prime of not.  
+  
+![](https://github.com/charantej224/icp2_map_reduce_example/blob/master/images/icp2_bonus_output.JPG)
