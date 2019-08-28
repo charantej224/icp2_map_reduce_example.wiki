@@ -10,7 +10,11 @@ output: word file with counted records.
 
 ## Problem2 : Counting the frequency of words in given text file that starts with letter ‘a’
 Inputs: word file (inserted into HDFS system)  
-output: word file with counted records starting with letter 'A' or 'a'
+  
+![](https://github.com/charantej224/icp2_map_reduce_example/blob/master/images/icp2_problem2_input.JPG)  
+output: word file with counted records starting with letter 'A' or 'a'  
+  
+![](https://github.com/charantej224/icp2_map_reduce_example/blob/master/images/icp2_problem2_output.JPG)
 
 ## Problem3 - Bonus Question : Determine the prime number in input and print number only once
 Inputs: word file (inserted into HDFS system) with numbers  
